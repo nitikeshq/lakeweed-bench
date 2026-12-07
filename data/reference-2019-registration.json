@@ -1,0 +1,90 @@
+{
+  "Bellandur": {
+    "raw_figure_match": 0.4234,
+    "source_to_scene": [
+      [
+        0.44754335669395656,
+        -0.0008907889373651154,
+        31.406225449894666
+      ],
+      [
+        0.000612957886703679,
+        0.41148892044571284,
+        70.15645491322938
+      ]
+    ],
+    "label_to_scene": [
+      [
+        0.4398584197088986,
+        -0.0009439638936819461,
+        32.666276817654186
+      ],
+      [
+        0.0006155779034121734,
+        0.4036745378357753,
+        69.56592394396444
+      ]
+    ],
+    "source_to_scene_registration": {
+      "matches": 49,
+      "inliers": 48,
+      "leave_one_control_out_median_pixels": 0.4134531401482553,
+      "leave_one_control_out_p90_pixels": 0.6682955326332832
+    },
+    "label_to_figure_registration": {
+      "matches": 49,
+      "inliers": 49,
+      "leave_one_control_out_median_pixels": 0.400763846044956,
+      "leave_one_control_out_p90_pixels": 0.7817643364740533
+    },
+    "counts": {
+      "water": 3505,
+      "macrophytes": 25797,
+      "algae": 1239
+    }
+  },
+  "Varthur": {
+    "raw_figure_match": 0.7378,
+    "source_to_scene": [
+      [
+        0.3503124593111315,
+        1.095746674890707e-05,
+        899.3091566691462
+      ],
+      [
+        -0.00048714724987424993,
+        0.31893840165134446,
+        -55.00573969369853
+      ]
+    ],
+    "label_to_scene": [
+      [
+        0.3439092394582573,
+        -7.177230079188186e-05,
+        900.5984032957647
+      ],
+      [
+        -0.0004448934302980302,
+        0.3135640931783974,
+        -58.02329248837105
+      ]
+    ],
+    "source_to_scene_registration": {
+      "matches": 23,
+      "inliers": 22,
+      "leave_one_control_out_median_pixels": 0.22525260279267117,
+      "leave_one_control_out_p90_pixels": 0.7953293406720602
+    },
+    "label_to_figure_registration": {
+      "matches": 54,
+      "inliers": 54,
+      "leave_one_control_out_median_pixels": 0.5152443082916125,
+      "leave_one_control_out_p90_pixels": 0.8910171832570227
+    },
+    "counts": {
+      "water": 518,
+      "macrophytes": 11006,
+      "algae": 1741
+    }
+  }
+}

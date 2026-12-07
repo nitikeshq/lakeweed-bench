@@ -1,0 +1,65 @@
+[
+  {
+    "offset_x_pixels": -1,
+    "offset_y_pixels": -1,
+    "ndvi_f1": 0.9867367851204516,
+    "varthur_model_f1": 0.9883321361315498,
+    "delta_f1_percentage_points": 0.15953510110982005
+  },
+  {
+    "offset_x_pixels": 0,
+    "offset_y_pixels": -1,
+    "ndvi_f1": 0.9868074899411947,
+    "varthur_model_f1": 0.9882896704406424,
+    "delta_f1_percentage_points": 0.1482180499447705
+  },
+  {
+    "offset_x_pixels": 1,
+    "offset_y_pixels": -1,
+    "ndvi_f1": 0.9842338421062813,
+    "varthur_model_f1": 0.9852701127089001,
+    "delta_f1_percentage_points": 0.1036270602618794
+  },
+  {
+    "offset_x_pixels": -1,
+    "offset_y_pixels": 0,
+    "ndvi_f1": 0.9867048555338378,
+    "varthur_model_f1": 0.9882572517303057,
+    "delta_f1_percentage_points": 0.15523961964678534
+  },
+  {
+    "offset_x_pixels": 0,
+    "offset_y_pixels": 0,
+    "ndvi_f1": 0.9861528033310739,
+    "varthur_model_f1": 0.9882059865322487,
+    "delta_f1_percentage_points": 0.20531832011747575
+  },
+  {
+    "offset_x_pixels": 1,
+    "offset_y_pixels": 0,
+    "ndvi_f1": 0.9827122253412061,
+    "varthur_model_f1": 0.9847081712062257,
+    "delta_f1_percentage_points": 0.19959458650196105
+  },
+  {
+    "offset_x_pixels": -1,
+    "offset_y_pixels": 1,
+    "ndvi_f1": 0.9833065748496044,
+    "varthur_model_f1": 0.9839023252196905,
+    "delta_f1_percentage_points": 0.05957503700860789
+  },
+  {
+    "offset_x_pixels": 0,
+    "offset_y_pixels": 1,
+    "ndvi_f1": 0.9820889748549323,
+    "varthur_model_f1": 0.9832558682250443,
+    "delta_f1_percentage_points": 0.11668933701119988
+  },
+  {
+    "offset_x_pixels": 1,
+    "offset_y_pixels": 1,
+    "ndvi_f1": 0.9786369441541856,
+    "varthur_model_f1": 0.9800809212573919,
+    "delta_f1_percentage_points": 0.14439771032063176
+  }
+]

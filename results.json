@@ -1,0 +1,72 @@
+{
+  "historical": {
+    "scope": "Prediction comparison on the historical images. Return labels unavailable.",
+    "common_area_ha": 317.56,
+    "ndvi_cover_ha": [
+      273.56,
+      212.21,
+      214.43
+    ],
+    "model_cover_ha": [
+      303.97,
+      226.77,
+      230.98
+    ],
+    "ndvi_possible_return_ha": 5.95,
+    "model_possible_return_ha": 6.38,
+    "overlap_ha": 1.8
+  },
+  "bellandur_2019": {
+    "scope": "Bellandur vegetation cover on one 2019 scene, using digitized published masks",
+    "ndvi_0_30": {
+      "tp": 25460,
+      "fp": 380,
+      "fn": 335,
+      "tn": 4212,
+      "precision": 0.9852941176470589,
+      "recall": 0.987012987012987,
+      "f1": 0.9861528033310739,
+      "iou": 0.9726838586437441,
+      "observations": 30387
+    },
+    "saigon_model": {
+      "tp": 25791,
+      "fp": 2544,
+      "fn": 4,
+      "tn": 2048,
+      "precision": 0.9102170460561143,
+      "recall": 0.9998449311882148,
+      "f1": 0.9529281359689636,
+      "iou": 0.9100885705211899,
+      "observations": 30387
+    },
+    "varthur_model": {
+      "tp": 25388,
+      "fp": 199,
+      "fn": 407,
+      "tn": 4393,
+      "precision": 0.9922226130456873,
+      "recall": 0.9842217484008529,
+      "f1": 0.9882059865322487,
+      "iou": 0.9766869277525583,
+      "observations": 30387
+    }
+  },
+  "historical_varthur_model": {
+    "scope": "Prediction comparison on the historical images. Return labels unavailable.",
+    "common_area_ha": 317.56,
+    "ndvi_cover_ha": [
+      273.56,
+      212.21,
+      214.43
+    ],
+    "model_cover_ha": [
+      272.93,
+      207.42,
+      210.6
+    ],
+    "ndvi_possible_return_ha": 5.95,
+    "model_possible_return_ha": 5.3,
+    "overlap_ha": 2.11
+  }
+}

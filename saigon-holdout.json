@@ -1,0 +1,36 @@
+{
+  "scope": "Five buffered longitude blocks on the Saigon source dataset.",
+  "ndvi_0_30": {
+    "tp": 232,
+    "fp": 0,
+    "fn": 75,
+    "tn": 289,
+    "precision": 1.0,
+    "recall": 0.755700325732899,
+    "f1": 0.8608534322820037,
+    "iou": 0.755700325732899,
+    "observations": 596
+  },
+  "ndvi_tuned_in_fold": {
+    "tp": 306,
+    "fp": 32,
+    "fn": 1,
+    "tn": 257,
+    "precision": 0.9053254437869822,
+    "recall": 0.996742671009772,
+    "f1": 0.9488372093023256,
+    "iou": 0.9026548672566371,
+    "observations": 596
+  },
+  "spectral_model": {
+    "tp": 296,
+    "fp": 1,
+    "fn": 11,
+    "tn": 288,
+    "precision": 0.9966329966329966,
+    "recall": 0.9641693811074918,
+    "f1": 0.9801324503311258,
+    "iou": 0.961038961038961,
+    "observations": 596
+  }
+}

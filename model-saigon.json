@@ -1,0 +1,47 @@
+{
+  "type": "l2-logistic-regression",
+  "bands": [
+    "blue",
+    "green",
+    "red",
+    "nir"
+  ],
+  "features": [
+    "blue",
+    "green",
+    "red",
+    "nir",
+    "ndvi",
+    "green_ndvi"
+  ],
+  "center": [
+    0.09622500000000003,
+    0.11487936241610744,
+    0.09333640939597318,
+    0.1770161073825503,
+    0.1778932352110116,
+    0.08596679597654694
+  ],
+  "scale": [
+    0.03715441832641845,
+    0.028527443991134428,
+    0.036723476021945554,
+    0.12381712148474054,
+    0.40737602741616274,
+    0.371880500651233
+  ],
+  "intercept": 1.2988711658966814,
+  "coefficients": [
+    0.08913152164234446,
+    -0.2917156333659054,
+    -0.8777199642936407,
+    1.2719879847267814,
+    1.9825767610366876,
+    1.8920064193456538
+  ],
+  "probability_threshold": 0.5,
+  "regularization": 0.01,
+  "training_count": 596,
+  "training_positive_count": 307,
+  "training_source": "Janssens et al., Saigon River Sentinel-2 sample points"
+}

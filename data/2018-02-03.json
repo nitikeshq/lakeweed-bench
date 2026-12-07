@@ -1,0 +1,26 @@
+{
+  "id": "S2B_43PGQ_20180203_0_L2A",
+  "datetime": "2018-02-03T05:10:14.462000Z",
+  "tile_cloud_cover_pct": 0.960359,
+  "platform": "sentinel-2b",
+  "epsg": 32643,
+  "transform": [
+    10,
+    0,
+    786640,
+    0,
+    -10,
+    1433260
+  ],
+  "width": 484,
+  "height": 328,
+  "bands": {
+    "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/P/GQ/2018/2/S2B_43PGQ_20180203_0_L2A/B02.tif",
+    "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/P/GQ/2018/2/S2B_43PGQ_20180203_0_L2A/B03.tif",
+    "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/P/GQ/2018/2/S2B_43PGQ_20180203_0_L2A/B04.tif",
+    "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/P/GQ/2018/2/S2B_43PGQ_20180203_0_L2A/B08.tif",
+    "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/43/P/GQ/2018/2/S2B_43PGQ_20180203_0_L2A/SCL.tif"
+  },
+  "stac_item": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_43PGQ_20180203_0_L2A",
+  "license": "Copernicus Sentinel data"
+}
