@@ -2,6 +2,8 @@
 
 A satellite benchmark for aquatic weed cover and post-cleanup reappearance. Bellandur Lake is the first site.
 
+[Hugging Face dataset](https://huggingface.co/datasets/nitikeshd/lakeweed-bench) · [Varthur model](https://huggingface.co/nitikeshd/lakeweed-bench-varthur) · [Saigon model](https://huggingface.co/nitikeshd/lakeweed-bench-saigon)
+
 ![Bellandur Lake before and after the 2017 deweeding campaign, with a map of possible vegetation reappearance](docs/bellandur-cleanup-heatmap.png)
 
 ## Run the benchmark
